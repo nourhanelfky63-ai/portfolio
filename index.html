@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Nourhan Mohamed</title>
+<meta name="claude:search" content="Student portfolio of Nourhan Mohamed, Faculty of Computers and Information Technology, Innovation University. Browse university projects by year, view app design concepts and try a disk scheduling demo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* one column journey, newest first; ocean teal + coral */
+:root{--bg:#050b14;--card:#0b1626;--fg:#f2fbff;--mute:#a9c4d6;--line:#1c3350;--acc:#00e5ff;--teal:#ff3d8b;--tint:#12284a;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.65 Inter,system-ui,sans-serif}
+.w{max-width:960px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,8vw,4.2rem);font-weight:800}h2{font-size:1.5rem;margin-bottom:4px}h3{font-size:1.15rem}
+header{padding-block:56px 32px}header p{max-width:56ch;color:var(--mute);font-size:1.05rem}
+.mono{font:500 12px 'JetBrains Mono',monospace;color:var(--teal);text-transform:uppercase;letter-spacing:.08em}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+button{font:600 13px Inter,sans-serif;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+section{padding-block:28px}.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+article p{color:var(--mute);margin:8px 0}
+ul.t{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0 0}
+ul.t li{background:var(--tint);border-radius:6px;padding:2px 9px;font-size:12px}
+figure{margin:14px 0 0}figure img{max-width:100%;border-radius:10px;display:block;max-height:520px;margin:auto}figcaption{color:var(--mute);font-size:12px;text-align:center}
+.stats{display:flex;flex-wrap:wrap;gap:24px;margin:12px 0;font-variant-numeric:tabular-nums}.stats b{display:block;font:800 1.5rem Sora,sans-serif;color:var(--acc)}
+.phones{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:14px}
+.ph{flex:0 0 220px;height:440px;scroll-snap-align:start;border:7px solid #0d1f25;border-radius:30px;background:#f3f8f8;color:#12282f;padding:18px 14px;box-sizing:border-box;font-size:12px;display:flex;flex-direction:column;gap:9px;overflow:hidden}
+.ph h4{margin:0;font:700 15px Sora,sans-serif}.bx{background:#fff;border-radius:10px;padding:9px 10px;box-shadow:0 2px 8px #0000000d}
+.pb{background:#0f7c88;color:#fff;border-radius:9px;text-align:center;padding:9px;font-weight:600}.g{background:#f0956f;border-radius:5px;height:7px}
+.tag{margin-top:auto;text-align:center;color:#5f7a80;font-size:10px;letter-spacing:.08em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.me{align-self:flex-end;background:#d9efe9}
+#track{width:100%;height:auto;margin-top:10px}#alg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+input{font:inherit;width:100%;box-sizing:border-box;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+footer{padding-block:32px 48px;color:var(--mute)}a{color:var(--acc)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f5560,#08252f);color:#fff}
+#pond{position:absolute;inset:0;width:100%;height:100%}
+.hin{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:16px;align-items:end;pointer-events:none}
+.hin header{align-self:center}.hero .mono{color:#9fe3d3}.hero header p{color:#d5ecec}.hero h1{font-size:clamp(2.6rem,8vw,5rem)}
+#me{width:100%;max-width:340px;justify-self:center;display:block}
+@media(max-width:700px){.hin{grid-template-columns:minmax(0,1fr)}#me{max-width:250px}}
+.sec-nav{display:flex;flex-wrap:wrap;gap:16px;padding-block:14px;font-weight:600}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.certs figure,.pics figure{margin:0}.certs img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--tint);border-radius:10px}
+.certs figcaption,.pics figcaption{margin-top:6px;font-size:13px}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px;align-items:start}.pics img{border-radius:10px;width:100%}
+.shot{border-radius:10px;border:1px solid var(--line);display:block;margin-top:14px;width:100%}
+html{scroll-behavior:smooth}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:100%;background:var(--teal);transform-origin:0 50%;transform:scaleX(0);z-index:20}
+button,.sec-nav a{min-height:44px}.sec-nav a{display:inline-flex;align-items:center}
+article[data-c]{transition:transform .25s ease,box-shadow .25s ease}
+@media(hover:hover){article[data-c]:hover{transform:translateY(-4px);box-shadow:0 16px 34px #0b3a4224}.certs img{transition:transform .25s}.certs img:hover{transform:scale(1.04)}}
+.hin header>*{animation:up .7s ease both}.hin header>h1{animation-delay:.12s}.hin header>p{animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.strip{overflow:hidden;border-block:1px solid var(--line);padding-block:12px;white-space:nowrap}
+.strip div{display:inline-block;animation:run 28s linear infinite;font:600 14px Sora,sans-serif;color:var(--acc)}
+.strip:hover div{animation-play-state:paused}@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.hin{align-items:center;padding-block:28px}.hin header{padding-block:20px}
+#frame{justify-self:center;width:100%;max-width:400px;pointer-events:auto;perspective:900px;animation:float 6s ease-in-out infinite}
+#me{max-width:100%;border-radius:28px;box-shadow:0 24px 60px #0007;transition:transform .2s ease-out}
+@media(max-width:700px){#me{max-width:100%}#frame{max-width:320px}}
+@keyframes float{50%{translate:0 -10px}}
+ul.t li,button,.sec-nav a,footer a,article p a,.stats span,h2,h3,.ph{transition:scale .2s ease,translate .2s ease}
+h2,h3,.stats span{width:fit-content}
+ul.t li:hover,ul.t li:active,button:hover,button:active,.sec-nav a:hover,footer a:hover,article p a:hover{scale:1.12}
+h2:hover,h3:hover,.stats span:hover,h2:active,h3:active{scale:1.05}
+.ph:hover,.ph:active{translate:0 -8px}
+article img,.shot{cursor:zoom-in;transition:scale .25s ease}
+article img:hover,article img:active,.shot:hover{scale:1.04}
+#zoom{position:fixed;inset:0;z-index:50;background:#04141add;display:grid;place-items:center;padding:16px;cursor:zoom-out}
+#zoom[hidden]{display:none}#zoom img{max-width:100%;max-height:88vh;border-radius:12px;animation:pop .25s ease}@keyframes pop{from{scale:.7;opacity:0}}
+html{overflow-x:clip}body{overflow-x:clip;background:radial-gradient(700px 500px at 0 25%,#00e5ff1c,transparent),radial-gradient(700px 500px at 100% 60%,#ff3d8b1f,transparent),radial-gradient(700px 600px at 20% 90%,#c6ff0014,transparent),var(--bg)}
+.hero{background:radial-gradient(circle at 50% 55%,#0e3a5c,#050b14 70%)}
+.hin{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:14px;padding-block:44px 56px}
+.hin header{display:contents}.hin .mono{order:1;color:#c6ff00}.hin h1{order:2;background:linear-gradient(90deg,#00e5ff,#c6ff00,#ff3d8b,#00e5ff);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .7s both,shine 7s linear infinite;animation-delay:0s}
+#frame{order:3;max-width:460px;border-radius:32px;padding:5px;background:conic-gradient(from var(--ang),#00e5ff,#ff3d8b,#ffb300,#c6ff00,#00e5ff);box-shadow:0 0 50px #00e5ff66,0 0 90px #ff3d8b44;animation:float 6s ease-in-out infinite,spin 5s linear infinite}
+.hin header>p{order:4;margin:8px 0 0}@media(max-width:700px){#frame{max-width:340px}}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--ang:360deg}}@keyframes shine{to{background-position:300%}}
+.strip{rotate:-3deg;width:110vw;margin:6px 0 26px calc(50% - 55vw);border:0;background:linear-gradient(90deg,#ff3d8b,#ffb300,#c6ff00,#00e5ff);box-shadow:0 0 34px #ff3d8b88;padding-block:14px}
+.strip div{color:#050b14;font-size:18px;font-weight:800;animation-duration:22s}
+.sec-nav a{padding:0 18px;border-radius:99px;border:2px solid var(--c,#00e5ff);color:var(--fg);text-decoration:none;box-shadow:0 0 16px var(--c,#00e5ff)}
+.sec-nav a:nth-child(2){--c:#ff3d8b}.sec-nav a:nth-child(3){--c:#c6ff00}
+button[aria-pressed="true"]{box-shadow:0 0 22px var(--acc)}
+h2{font-size:2rem;text-shadow:0 0 24px #00e5ff99}
+article{--c:#00e5ff;border:2px solid transparent;border-radius:22px;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--ang),var(--c),transparent 30%,var(--c) 50%,transparent 80%,var(--c)) border-box;box-shadow:0 0 26px color-mix(in srgb,var(--c) 30%,transparent);animation:spin 6s linear infinite}
+article:nth-of-type(4n+2){--c:#ff3d8b}article:nth-of-type(4n+3){--c:#c6ff00}article:nth-of-type(4n){--c:#ffb300}
+article h3{display:flex;align-items:center;gap:12px;color:var(--c);width:auto}
+.ico{flex:0 0 46px;height:46px;border-radius:14px;background:var(--c);color:#050b14;display:grid;place-items:center;box-shadow:0 0 22px var(--c);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -6px;rotate:8deg}}
+ul.t li{border:1px solid var(--c,#00e5ff);color:var(--fg)}
+@media(hover:hover){article[data-c]:hover,article[data-x]:hover{box-shadow:0 0 55px color-mix(in srgb,var(--c) 70%,transparent)}}
+.certs figure{animation:bob2 4s ease-in-out infinite}.certs figure:nth-child(2n){animation-delay:-2s}@keyframes bob2{50%{translate:0 -7px}}
+.certs img:hover{box-shadow:0 0 30px var(--c)}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;background:radial-gradient(circle,#0e3a5c,#050b14 70%);cursor:pointer;padding:16px;animation:swipe .8s 3s cubic-bezier(.8,0,.2,1) forwards}
+#intro[hidden]{display:none}
+#intro b{display:flex;flex-wrap:wrap;justify-content:center;column-gap:.35em;font:800 clamp(2.6rem,11vw,6.5rem)/1.1 Sora,system-ui,sans-serif;direction:ltr}
+#intro i{font-style:normal;display:inline-block;color:var(--k);text-shadow:0 0 28px var(--k);animation:drop .7s var(--d) cubic-bezier(.2,1.6,.4,1) both}
+#intro small{font:600 15px 'JetBrains Mono',monospace;letter-spacing:.3em;color:#f2fbff;animation:up .6s 1.9s both}
+#intro u{position:absolute;bottom:-4px;left:0;right:0;height:8px;background:linear-gradient(90deg,#ff3d8b,#ffb300,#c6ff00,#00e5ff)}
+@keyframes drop{from{opacity:0;transform:translateY(-70vh) rotate(-40deg)}}
+@keyframes swipe{to{transform:translateY(-105%);visibility:hidden}}
+body.shake>.hero,body.shake>.w,#intro.shake b{animation:shake .5s}
+@keyframes shake{20%{translate:-12px 6px}40%{translate:11px -7px}60%{translate:-8px -4px}80%{translate:6px 4px}}
+</style>
+<div id="intro" role="presentation"><b aria-label="Nourhan Mohamed"><span><i style="--k:#00e5ff;--d:0.15s">N</i><i style="--k:#c6ff00;--d:0.24s">o</i><i style="--k:#ffb300;--d:0.33s">u</i><i style="--k:#ff3d8b;--d:0.42s">r</i><i style="--k:#00e5ff;--d:0.51s">h</i><i style="--k:#c6ff00;--d:0.60s">a</i><i style="--k:#ffb300;--d:0.69s">n</i></span><span><i style="--k:#ff3d8b;--d:0.78s">M</i><i style="--k:#00e5ff;--d:0.87s">o</i><i style="--k:#c6ff00;--d:0.96s">h</i><i style="--k:#ffb300;--d:1.05s">a</i><i style="--k:#ff3d8b;--d:1.14s">m</i><i style="--k:#00e5ff;--d:1.23s">e</i><i style="--k:#c6ff00;--d:1.32s">d</i></span></b><small>MY PORTFOLIO</small><u></u></div>
+<div class="hero"><canvas id="pond" aria-hidden="true"></canvas><div class="w hin"><header><div class="mono">Innovation University · Faculty of Computers &amp; IT</div><h1>hi, I'm Nourhan</h1>
+<p>Computing student building intelligent systems, and PR Vice Head at the Line Follower Robotics Bootcamp 2026. Drag the dots, tap the network, and tap any picture to enlarge it.</p></header><div id="frame"><svg id="me" viewBox="0 0 1024 1024" role="img" aria-label="Illustrated portrait of Nourhan; she blinks and glances around"><image href="img/avatar.jpg" width="1024" height="1024"/><clipPath id="o1"><path d="M464 252Q472 242 486 244Q498 250 505 269Q490 271 478 266Q469 261 464 252Z"/></clipPath><clipPath id="i1"><circle cx="485" cy="256.5" r="12.6"/></clipPath>
+<g clip-path="url(#o1)"><path d="M464 252Q472 242 486 244Q498 250 505 269Q490 271 478 266Q469 261 464 252Z" fill="#eaddd6"/><g class="ir"><image href="img/avatar.jpg" width="1024" height="1024" clip-path="url(#i1)"/></g></g>
+<g class="lid" opacity="0"><path d="M464 252Q472 242 486 244Q498 250 505 269Q490 271 478 266Q469 261 464 252Z" fill="#d9976f" stroke="#d9976f" stroke-width="5"/><path d="M464 252.5Q485 269.5 506 270.5" fill="none" stroke="#2a1712" stroke-width="3.5" stroke-linecap="round"/></g><clipPath id="o2"><path d="M555 286Q567 274 583 275Q592 281 596 295Q586 298 575 295Q563 292 555 286Z"/></clipPath><clipPath id="i2"><circle cx="576" cy="285" r="12.6"/></clipPath>
+<g clip-path="url(#o2)"><path d="M555 286Q567 274 583 275Q592 281 596 295Q586 298 575 295Q563 292 555 286Z" fill="#eaddd6"/><g class="ir"><image href="img/avatar.jpg" width="1024" height="1024" clip-path="url(#i2)"/></g></g>
+<g class="lid" opacity="0"><path d="M555 286Q567 274 583 275Q592 281 596 295Q586 298 575 295Q563 292 555 286Z" fill="#d9976f" stroke="#d9976f" stroke-width="5"/><path d="M555 281Q576 298 597 298" fill="none" stroke="#2a1712" stroke-width="3.5" stroke-linecap="round"/></g></svg></div></div></div>
+<div class="w">
+<div id="bar" aria-hidden="true"></div><div class="strip" aria-label="Skills"><div><span>Python ✦ Fuzzy Logic ✦ Neural Networks ✦ Search Algorithms ✦ React ✦ Node.js ✦ OpenGL ✦ Ontologies ✦ Digital Circuits ✦ Networking ✦ Linux ✦ UI/UX ✦ </span><span aria-hidden="true">Python ✦ Fuzzy Logic ✦ Neural Networks ✦ Search Algorithms ✦ React ✦ Node.js ✦ OpenGL ✦ Ontologies ✦ Digital Circuits ✦ Networking ✦ Linux ✦ UI/UX ✦ </span></div></div>
+<nav class="sec-nav"><a href="#work">Projects</a><a href="#certs">Certificates</a><a href="https://www.linkedin.com/in/nour-mohamed-elfky-843080360/">LinkedIn</a></nav>
+<div id="work"><nav id="f" aria-label="Filter projects">
+<button data-f="all" aria-pressed="true">All work</button><button data-f="ai" aria-pressed="false">AI</button><button data-f="sys" aria-pressed="false">Systems &amp; hardware</button><button data-f="soft" aria-pressed="false">Software &amp; design</button><button data-f="data" aria-pressed="false">Data</button>
+</nav></div>
+
+<section><div class="mono">Year 3 · Semester 1 · now</div><h2>Intelligent systems</h2>
+<div class="grid">
+<article data-c="ai"><h3>Digital Sherlock</h3><p>An explainable detective system that re-reasons as you add evidence. Five algorithms written from scratch. Computational Cognitive Sciences (AI311), team of five. <b>My role: project lead.</b> I designed the knowledge representation, built the rule engine and assembled the report.</p><ul class="t"><li>Python</li><li>Rule inference</li><li>Bayes</li><li>BFS</li><li>K-NN</li></ul><img class="shot" src="img/sherlock.jpg" alt="Digital Sherlock showing ranked hypotheses and an evidence map" loading="lazy"><p><a href="https://github.com/nourhanelfky63-ai/Digital-Sherlock">Code on GitHub</a></p></article>
+<article data-c="ai sys"><h3>Fuzzy CPU scheduling, three stages</h3><p>A Mamdani fuzzy scheduler, then membership functions tuned with GA, PSO and ACO, then a neural network that learns the tuned priority surface (test R² 0.9987). Computational Intelligence (AI312). Team project.</p><ul class="t"><li>Fuzzy logic</li><li>GA · PSO · ACO</li><li>MLP</li><li>scikit-learn</li></ul><p><a href="https://github.com/nourhanelfky63-ai/CPU-Scheduling">Reports on GitHub</a></p><figure><img src="img/fuzzy.jpg" alt="Project poster and laptop showing the fuzzy membership functions" loading="lazy"><figcaption>Presenting the project: poster and report</figcaption></figure></article>
+<article data-c="ai data"><h3>Smart Beauty &amp; Skincare Advisor</h3><p>An OWL ontology that classifies skincare products from their ingredients, with a reasoner doing the classification. 20 products and 25 ingredients. Fundamentals of AI (CF321). Team project.</p><ul class="t"><li>OWL 2 DL</li><li>Protégé</li><li>HermiT</li></ul><p><a href="https://github.com/nourhanelfky63-ai/Smart_Beauty-Skincare_Advisor">Code on GitHub</a></p></article>
+<article data-c="ai soft"><h3>Island Chase</h3><p>A 3D game where a hero has to catch a villain before he escapes. Compares BFS, DFS, greedy search and A*; A* gives the earliest catch with 142 nodes expanded. Fundamentals of AI (CF321). Team project.</p><ul class="t"><li>Python</li><li>Pygame</li><li>A*</li><li>Web</li></ul><p><a href="https://nourhanelfky63-ai.github.io/island-chase/">Play it in your browser</a></p><p><a href="https://github.com/nourhanelfky63-ai/island-chase">Code on GitHub</a></p></article>
+<article data-c="soft"><h3>Silent Signals</h3><p>A sign language learning platform, specified, modelled and prototyped for Software Engineering (CF313). Team project.</p><ul class="t"><li>SRS</li><li>UML</li><li>DFD</li><li>HTML/CSS</li></ul><img class="shot" src="img/signals.jpg" alt="Silent Signals Arabic sign-in screen" loading="lazy"><p><a href="https://github.com/nourhanelfky63-ai/Silent-Signals">Code on GitHub</a></p></article>
+</div></section>
+
+<section><div class="mono">Year 2 · Semester 2 · 2026</div><h2>Operating systems meet graphics</h2>
+<div class="grid">
+<article data-c="sys ai"><h3>3D disk scheduling simulator</h3><p>Disk scheduling algorithms visualised inside a 3D hard drive, with an AI layer that optimises the request queue. Operating Systems and Computer Graphics. Team project.</p><ul class="t"><li>Python</li><li>Pygame</li><li>OpenGL</li><li>NumPy</li></ul>
+<p><b>Try the idea:</b> a small web demo made for this page. Edit the queue and pick an algorithm.</p>
+<label for="q">Track requests (0–199)</label><input id="q" value="98, 183, 37, 122, 14, 124, 65, 67">
+<label for="h">Head starts at</label><input id="h" type="number" min="0" max="199" value="53">
+<div id="alg"></div><svg id="track" viewBox="0 0 600 260" role="img" aria-label="Head movement"></svg><div class="stats"><span><b id="mv"></b>tracks moved</span></div></article>
+</div></section>
+
+<section><div class="mono">Year 2 · Semester 1 · December 2025</div><h2>Foundations</h2>
+<div class="grid">
+<article data-c="sys"><h3>ALU on breadboards</h3><p>An arithmetic logic unit built by hand with two registers and a 555 timer clock. Team project, presented to Eng. Sohier Khaled.</p><ul class="t"><li>74LS283 adders</li><li>74LS86 XOR</li><li>74LS173 registers</li><li>555 timer</li></ul><figure><img src="img/alu.jpg" alt="The ALU circuit wired across breadboards with LEDs"><figcaption>The finished circuit</figcaption></figure></article>
+<article data-c="ai soft"><h3>AAAI, an AI academic advisor</h3><p>An app that answers academic questions, gives personalised guidance, predicts GPA and supports course registration. Supervised by Dr. Ahmed Nagm and Eng. Hanan Elsayed. Team project.</p><ul class="t"><li>React</li><li>Node.js</li><li>HTML/CSS</li><li>UI/UX</li></ul>
+<div class="phones" tabindex="0" aria-label="UI concept screens, scroll sideways">
+<div class="ph"><h4>Welcome back</h4>Log in to continue your academic journey<div class="bx">Student ID</div><div class="bx">Password</div><div class="pb">Log in</div><div class="tag">UI CONCEPT</div></div>
+<div class="ph"><h4>Academic Advisor AI</h4>Guidance like a real academic advisor<div class="g" style="width:65%"></div><div class="two"><div class="bx">Instant answers</div><div class="bx">Smart courses</div><div class="bx">GPA prediction</div><div class="bx">Registration</div></div><div class="pb">Ask the advisor</div><div class="tag">UI CONCEPT</div></div>
+<div class="ph"><h4>Dashboard</h4><div class="bx">Current GPA (sample)<h4>3.20</h4></div><div class="bx">Credit hours 72 / 136<div class="g" style="width:53%"></div></div><div class="bx">Today<br>Algorithms · 10:00<br>Databases · 12:00</div><div class="pb">Register courses</div><div class="tag">UI CONCEPT · SAMPLE DATA</div></div>
+<div class="ph"><h4>GPA prediction</h4><div class="bx">Expected grades<br>Algorithms: A-<br>Databases: B+<br>Networks: A</div><div class="bx">Predicted term GPA<h4>3.67</h4><div class="g" style="width:91%"></div></div><div class="pb">Recalculate</div><div class="tag">UI CONCEPT · SAMPLE DATA</div></div>
+<div class="ph"><h4>Advisor chat</h4><div class="bx me">Which course should I take next?</div><div class="bx">You passed Data Structures, so Algorithms is a good next step.</div><div class="bx me">Add it to my plan</div><div class="bx">Added to your draft plan.</div><div class="bx" style="margin-top:auto">Type a question…</div><div class="tag" style="margin:0">UI CONCEPT · SAMPLE DATA</div></div>
+</div><p><b>Shown at the Student Projects Exhibition 2026</b></p><div class="pics"><figure><img src="img/me.jpg" alt="With my exhibition certificate" loading="lazy"><figcaption>With my exhibition certificate</figcaption></figure><figure><img src="img/aaai1.jpg" alt="My certificate" loading="lazy"><figcaption>My certificate</figcaption></figure><figure><img src="img/aaai2.jpg" alt="Project team certificate" loading="lazy"><figcaption>Project team certificate</figcaption></figure></div></article>
+<article data-c="data"><h3>Drug response probability study</h3><p>Python simulation of patient response using Bernoulli, binomial, negative binomial and normal distributions. Probability and Statistics (BS214), supervised by Dr. Shaimaa Mohamed and Eng. Mai. Team project.</p>
+<div class="stats"><span><b>50</b>patients</span><span><b>0.74</b>response probability</span><span><b>6.89</b>mean recovery days</span></div><ul class="t"><li>Python</li><li>NumPy</li><li>SciPy</li><li>pandas</li><li>Matplotlib</li></ul><figure><img src="img/dist.jpg" alt="Histograms of Bernoulli, binomial and negative binomial simulations"><figcaption>Simulation results</figcaption></figure></article>
+</div></section>
+
+<section id="certs"><div class="mono">Beyond coursework</div><h2>Certificates</h2><div class="grid"><article data-x><h3>IEEE and student activities</h3><div class="certs"><figure><img src="img/robot.jpg" alt="Line Follower Robotics Bootcamp: PR Vice Head, competition judge and executive committee member, August 2026" loading="lazy"><figcaption>Line Follower Robotics Bootcamp: PR Vice Head, competition judge and executive committee member, August 2026</figcaption></figure><figure><img src="img/msi.jpg" alt="IEEE Student Branch with MSI: certificate of appreciation" loading="lazy"><figcaption>IEEE Student Branch with MSI: certificate of appreciation</figcaption></figure><figure><img src="img/tep.jpg" alt="IEEE TEP 2026: certificate of appreciation" loading="lazy"><figcaption>IEEE TEP 2026: certificate of appreciation</figcaption></figure></div></article><article data-x><h3>AI training</h3><div class="certs"><figure><img src="img/nti.jpg" alt="National Telecommunication Institute: Artificial Intelligence, Level 1, 120 hours, 2026" loading="lazy"><figcaption>National Telecommunication Institute: Artificial Intelligence, Level 1, 120 hours, 2026</figcaption></figure><figure><img src="img/nti2.jpg" alt="With my NTI Artificial Intelligence certificate" loading="lazy"><figcaption>With my NTI Artificial Intelligence certificate</figcaption></figure></div></article><article data-x><h3>Data visualization</h3><div class="certs"><figure><img src="img/kaggle.jpg" alt="Kaggle: Data Visualization, October 2026" loading="lazy"><figcaption>Kaggle: Data Visualization, October 2026</figcaption></figure><figure><img src="img/worldbank.jpg" alt="World Bank Group Data Academy: Fundamentals of Data Visualization, October 2026" loading="lazy"><figcaption>World Bank Group Data Academy: Fundamentals of Data Visualization, October 2026</figcaption></figure><figure><img src="img/saylor.jpg" alt="Saylor: PRDV200 Communicating with Data, October 2026" loading="lazy"><figcaption>Saylor: PRDV200 Communicating with Data, October 2026</figcaption></figure></div></article><article data-x><h3>Networking and Linux</h3><div class="certs"><figure><img src="img/ccna.jpg" alt="Cisco Networking Academy: CCNA Introduction to Networks, May 2026" loading="lazy"><figcaption>Cisco Networking Academy: CCNA Introduction to Networks, May 2026</figcaption></figure><figure><img src="img/rhel.jpg" alt="Red Hat: Getting Started with Linux Fundamentals (RH104), attendance, 16 hours, May 2026" loading="lazy"><figcaption>Red Hat: Getting Started with Linux Fundamentals (RH104), attendance, 16 hours, May 2026</figcaption></figure></div></article></div></section>
+<footer>More on GitHub: <a href="https://github.com/nourhanelfky63-ai">github.com/nourhanelfky63-ai</a><br>Connect with me: <a href="https://www.linkedin.com/in/nour-mohamed-elfky-843080360/">LinkedIn</a></footer>
+</div>
+<script>
+const f=document.getElementById('f');f.onclick=e=>{const k=e.target.dataset.f;if(!k)return;for(const b of f.children)b.setAttribute('aria-pressed',b===e.target);
+document.querySelectorAll('article[data-c]').forEach(a=>a.hidden=k!=='all'&&!a.dataset.c.split(' ').includes(k));
+document.querySelectorAll('section:not(#certs)').forEach(s=>s.hidden=![...s.querySelectorAll('article[data-c]')].some(a=>!a.hidden))};
+const N=['FCFS','SSTF','SCAN','C-SCAN','LOOK','C-LOOK'];let cur='SSTF';
+function path(a,q,h){if(a==='FCFS')return[h,...q];if(a==='SSTF'){let r=[...q],p=[h];while(r.length){const c=p.at(-1);r.sort((x,y)=>Math.abs(x-c)-Math.abs(y-c));p.push(r.shift())}return p}
+const up=q.filter(x=>x>=h).sort((x,y)=>x-y),dn=q.filter(x=>x<h).sort((x,y)=>x-y),rv=[...dn].reverse();
+if(a==='SCAN')return[h,...up,...(dn.length?[199,...rv]:[])];if(a==='C-SCAN')return[h,...up,...(dn.length?[199,0,...dn]:[])];
+if(a==='LOOK')return[h,...up,...rv];return[h,...up,...dn]}
+function draw(){const q=document.getElementById('q').value.split(/[,،\s]+/).filter(Boolean).map(Number).filter(n=>n>=0&&n<=199).slice(0,20),h=Math.min(199,Math.max(0,+document.getElementById('h').value||0));
+const p=path(cur,q,h),X=v=>20+v*560/199,Y=i=>20+i*220/Math.max(1,p.length-1);let m=0;p.forEach((v,i)=>i&&(m+=Math.abs(v-p[i-1])));
+document.getElementById('mv').textContent=m;
+document.getElementById('track').innerHTML=`<polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="${p.map((v,i)=>X(v)+','+Y(i)).join(' ')}"/>`+p.map((v,i)=>`<circle cx="${X(v)}" cy="${Y(i)}" r="4" fill="var(--teal)"/><text x="${X(v)+(v>170?-8:8)}" y="${Y(i)+4}" text-anchor="${v>170?'end':'start'}" font-size="11" fill="var(--fg)">${v}</text>`).join('');
+for(const b of document.getElementById('alg').children)b.setAttribute('aria-pressed',b.textContent===cur)}
+N.forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{cur=n;draw()};document.getElementById('alg').append(b)});
+q.oninput=h.oninput=draw;draw();
+
+// data network
+const cv=document.getElementById('pond'),cx=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const col=['#00e5ff','#ff3d8b','#c6ff00','#ffb300'];let W,H,nodes=[],packs=[],waves=[],ptr=null,held=null;
+const node=(x,y,u=(Math.random()-.5)*.7,v=(Math.random()-.5)*.7)=>({x,y,u,v});
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;nodes=Array.from({length:Math.min(80,Math.round(W*H/11000))},()=>node(Math.random()*W,Math.random()*H));packs=[];held=null;still&&tick()}
+function send(a,b,fast){packs.push({a,b,t:0,s:(fast?.03:.008)+Math.random()*.014,c:col[Math.random()*4|0],bit:Math.random()<.35?(Math.random()<.5?'0':'1'):''})}
+function tick(){cx.clearRect(0,0,W,H);const links=[];
+for(const n of nodes){if(n===held)continue;
+if(ptr&&!held){const dx=ptr.x-n.x,dy=ptr.y-n.y,d=Math.hypot(dx,dy);if(d<200&&d>60){n.u+=dx/d*.03;n.v+=dy/d*.03}}
+n.x+=n.u;n.y+=n.v;const s=Math.hypot(n.u,n.v);if(s>.5){n.u*=.96;n.v*=.96}
+if(n.x<0||n.x>W){n.u*=-1;n.x=Math.max(0,Math.min(W,n.x))}if(n.y<0||n.y>H){n.v*=-1;n.y=Math.max(0,Math.min(H,n.y))}}
+const all=ptr&&!held?[...nodes,ptr]:nodes;
+all.forEach((a,i)=>{for(let j=i+1;j<all.length;j++){const b=all[j],hot=a===ptr||b===ptr||a===held||b===held,R=hot?190:130,d=Math.hypot(a.x-b.x,a.y-b.y);if(d<R){links.push([a,b]);cx.strokeStyle=hot?`rgba(198,255,0,${1-d/R})`:`rgba(0,229,255,${.55*(1-d/R)})`;cx.lineWidth=hot?1.8:1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}});
+for(const n of nodes){cx.fillStyle=n===held?'#c6ff00':'#9ff6ff';cx.beginPath();cx.arc(n.x,n.y,n===held?8:3,0,7);cx.fill()}
+waves=waves.filter(w=>(w.r+=6)<220);for(const w of waves){cx.strokeStyle=`rgba(255,61,139,${1-w.r/220})`;cx.lineWidth=3;cx.beginPath();cx.arc(w.x,w.y,w.r,0,7);cx.stroke()}cx.lineWidth=1;
+while(links.length&&packs.length<30){const l=links[Math.random()*links.length|0];send(l[0],l[1])}
+packs=packs.filter(p=>(p.t+=p.s)<1);cx.font='600 13px monospace';
+for(const p of packs){const x=p.a.x+(p.b.x-p.a.x)*p.t,y=p.a.y+(p.b.y-p.a.y)*p.t;cx.fillStyle=p.c;cx.shadowColor=p.c;cx.shadowBlur=14;if(p.bit)cx.fillText(p.bit,x-3,y+4);else{cx.beginPath();cx.arc(x,y,3.2,0,7);cx.fill()}cx.shadowBlur=0}
+still||requestAnimationFrame(tick)}
+size();addEventListener('resize',size);still||requestAnimationFrame(tick);
+// play: move to pull, drag a dot, tap for a burst and a new dot
+const hero=cv.parentElement,at=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+cv.style.touchAction='pan-y';cv.style.cursor='grab';
+hero.addEventListener('pointerdown',e=>{const q=at(e);held=nodes.find(n=>Math.hypot(n.x-q.x,n.y-q.y)<30)||null;if(held)return;
+waves.push({...q,r:4});for(const n of nodes){const dx=n.x-q.x,dy=n.y-q.y,d=Math.hypot(dx,dy)||1;if(d<200){n.u+=dx/d*5;n.v+=dy/d*5}}
+const n=node(q.x,q.y);nodes.push(n);if(nodes.length>120)nodes.shift();nodes.slice(-12,-1).forEach(m=>send(n,m,true))});
+hero.addEventListener('pointermove',e=>{const q=at(e);ptr=q;if(held){held.u=(q.x-held.x)*.3;held.v=(q.y-held.y)*.3;held.x=q.x;held.y=q.y}});
+const drop=e=>{held=null;if(!e||e.pointerType!=='mouse')ptr=null};addEventListener('pointerup',drop);addEventListener('pointercancel',()=>drop());hero.addEventListener('pointerleave',()=>ptr=null);
+// icons and 3D tilt on every card
+const P={ai:'M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2M6 6h12v12H6zM10 10h4v4h-4z',code:'M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16',chart:'M4 20V10M10 20V4M16 20v-7M2 20h20',chip:'M5 12h4l2-6 3 12 2-6h3',cert:'M12 3a6 6 0 100 12 6 6 0 000-12zM8.5 14L7 22l5-3 5 3-1.5-8',net:'M12 4v6M5 20v-4h14v4M12 10v6M10 2h4v4h-4z'};
+document.querySelectorAll('article').forEach(a=>{const t=a.querySelector('h3'),n=t.textContent,k=a.dataset.x!==undefined?(/Network/.test(n)?'net':/Data/.test(n)?'chart':'cert'):/probability/i.test(n)?'chart':/ALU|disk|CPU/i.test(n)?'chip':/Signals|Island/.test(n)?'code':'ai';
+t.insertAdjacentHTML('afterbegin',`<span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[k]}"/></svg></span>`);
+if(!still){a.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=a.getBoundingClientRect();a.style.transform=`perspective(1200px) rotateY(${((e.clientX-r.left)/r.width-.5)*5}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*3}deg)`});a.addEventListener('pointerleave',()=>a.style.transform='')}});
+// portrait: eyes turn gently toward the pointer, then drift back
+const me=document.getElementById('me'),irises=me.querySelectorAll('.ir');
+let tx=0,ty=0,ex=0,ey=0,rest;
+function look(e){const b=me.getBoundingClientRect(),dx=e.clientX-(b.left+b.width*.518),dy=e.clientY-(b.top+b.height*.264);
+tx=3.2*Math.tanh(dx/260);ty=1.6*Math.tanh(dy/260);clearTimeout(rest);rest=setTimeout(()=>tx=ty=0,2500)}
+addEventListener('pointermove',look);addEventListener('pointerdown',look);
+(function ease(){ex+=(tx-ex)*.12;ey+=(ty-ey)*.12;irises.forEach(e=>e.setAttribute('transform',`translate(${ex.toFixed(2)} ${ey.toFixed(2)})`));requestAnimationFrame(ease)})();
+const blink=()=>{const l=me.querySelectorAll('.lid');l.forEach(e=>e.setAttribute('opacity',1));setTimeout(()=>l.forEach(e=>e.setAttribute('opacity',0)),130)};
+if(!still)setInterval(blink,3800);me.addEventListener('click',blink);
+// tap any picture to enlarge it
+const zoom=document.createElement('div');zoom.id='zoom';zoom.hidden=true;zoom.innerHTML='<img alt="">';document.body.append(zoom);
+document.addEventListener('click',e=>{const i=e.target.closest('article img');if(!i)return;zoom.firstChild.src=i.src;zoom.firstChild.alt=i.alt;zoom.hidden=false});
+zoom.onclick=()=>zoom.hidden=true;addEventListener('keydown',e=>{if(e.key==='Escape')zoom.hidden=true});
+// scroll progress and reveal
+const bar=document.getElementById('bar');addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${m>0?scrollY/m:0})`},{passive:true});
+if(!still&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const side=[...document.querySelectorAll('article')].indexOf(e.target)%2?90:-90;e.target.animate([{opacity:0,transform:e.target.tagName==='H2'?'translateY(-40px)':`translate(${side}px,50px) scale(.92)`},{opacity:1,transform:'none'}],{duration:600,easing:'cubic-bezier(.2,.7,.2,1)'})}),{rootMargin:'0px 0px -60px'});
+document.querySelectorAll('article,section h2').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)io.observe(el)})}
+
+// opening: letters drop, the screen shakes, then everything swipes up
+const intro=document.getElementById('intro');
+function enter(){if(intro.hidden)return;intro.hidden=true;if(still)return;
+[['.hin .mono',-80],['.hin h1',-120],['#frame',160],['.hin header>p',100],['.strip',140]].forEach(([s,y],n)=>{const e=document.querySelector(s);e&&e.animate([{opacity:0,transform:`translateY(${y}px) scale(.9)`},{opacity:1,transform:'none'}],{duration:800,delay:n*110,fill:'backwards',easing:'cubic-bezier(.2,1.3,.4,1)'})})}
+if(still)intro.hidden=true;else{setTimeout(()=>{intro.classList.add('shake')},1650);setTimeout(enter,3800);intro.addEventListener('animationstart',e=>{if(e.animationName==='swipe')setTimeout(enter,450)});intro.onclick=enter}
+</script>
+
+</html>
